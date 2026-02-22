@@ -1,7 +1,7 @@
 # T Shop
 <desc>개발 기간|2023-07-21 ~ 2023-11-24</desc>
 <desc>프레임워크|Express</desc>
-<desc>프로젝트 유형|메인 프로젝트</desc>
+<desc>프로젝트 유형|사이드 프로젝트</desc>
 <desc>역할|백엔드, 프론트엔드</desc>
 <desc>소스코드|<a>https://github.com/Function1790/T-Shop</a></desc>
 ## 소개
