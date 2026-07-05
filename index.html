@@ -1,245 +1,438 @@
 <!DOCTYPE html>
-<html lang="kr">
+<html lang="ko">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>이재헌 (Function1790) — 백엔드 개발자 포트폴리오</title>
+  <meta name="description" content="구조를 먼저 고민하는 백엔드 개발자 이재헌의 포트폴리오. NestJS·Spring Boot 기반 서버 설계, 인증·인가, 푸시 알림, 데이터 분석 API 등 13개 프로젝트의 기술 기록.">
+  <link rel="canonical" href="https://function1790.github.io/">
+  <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+  <meta name="theme-color" content="#05070D">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="이재헌 (Function1790) — 백엔드 개발자 포트폴리오">
+  <meta property="og:description" content="구조를 먼저 고민하는 백엔드 개발자. NestJS·Spring Boot 서버 설계와 문제 해결의 기록.">
+  <meta property="og:url" content="https://function1790.github.io/">
+  <meta property="og:image" content="https://function1790.github.io/img/prof.jpg">
+  <link rel="stylesheet" href="/css/tokens.css">
   <link rel="stylesheet" href="/css/global.css">
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <title>Function1790</title>
-  <script>
-    function go(url) {
-      document.location = url;
-    }
-  </script>
 </head>
 
 <body>
-  <nav>
-    <header>
-      Function1790
-    </header>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <!-- Layer 1~3: 배경 공간 -->
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__aurora ambient__aurora--cyan"></div>
+    <div class="ambient__aurora ambient__aurora--indigo"></div>
+    <div class="ambient__aurora ambient__aurora--violet"></div>
+  </div>
+
+  <nav class="nav" aria-label="주 메뉴">
+    <a class="nav__brand" href="/">Function1790</a>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <span class="nav__indicator" aria-hidden="true"></span>
+    </ul>
+    <a class="nav__cta" href="https://github.com/Function1790" target="_blank" rel="noopener">
+      <i class="fab fa-github" aria-hidden="true"></i>GitHub
+    </a>
   </nav>
-  <div class="shade-effect"></div>
-  <section class="frame title-section">
-    <div class="frame-img"></div>
-    <div class="overlap-group">
-      <div class="center">
-        <img class="ellipse" src="img/prof.jpg" />
-      </div>
-      <div class="text-wrapper">Function1790</div>
-    </div>
-    <div class="grad-text">Backend Developer</div>
-    <p class="p" hidden>당연함에 의문을 던지고, 익숙함 속에서 새로움을 찾습니다.</p>
 
-  </section>
-  <section class="fade-up">
-    <div class="h2-wrap">
-      <h2>About Me</h2>
-      <div class="grad-text">Get to know me</div>
-    </div>
-    <div class="content">
-      <p>
-        안녕하세요! 저는 시스템의 흐름을 설계하고, 눈에 보이지 않는 곳에서<br>
-        사용자 경험을 지탱하는 백엔드 개발자 이재헌입니다. <br>
-        <br>
-        당연함에 의문을 던지고, 익숙함 속에서 새로움을 찾는 자세로,<br>
-        작동하지 않는 기능은 직접 구현하며 기술적 문제를 해결해왔습니다.<br>
-        <br>
-        기능 구현보다 구조 설계에 집중합니다.<br>
-        동작하지 않는 것은 직접 만들고, 익숙한 흐름도 다시 의심합니다.<br>
-        당연한 로직도 한 번 더 뜯어보며, 성능과 확장성을 함께 고민하는 백엔드 개발자입니다.<br>
+  <main id="main">
+    <!-- ============ Hero ============ -->
+    <section class="hero" aria-label="소개">
+      <div class="hero__eyebrow"><span class="eyebrow">Backend Engineer · Seoul</span></div>
+      <h1>당연한 구조에<br>질문을 던지는<br><span class="shine">백엔드 개발자</span></h1>
+      <p class="hero__desc">
+        안녕하세요, <strong>이재헌</strong>입니다.
+        NestJS와 Spring Boot로 <strong>13개 프로젝트</strong>의 서버를 설계했고,
+        인턴십에서는 인증·인가, 그룹 권한, 푸시 알림 시스템을 맡아
+        <strong>IDOR 취약점과 중복 알림 같은 실제 운영 문제</strong>를 추적해 해결했습니다.
+        기능이 "일단 도는 것"보다, 왜 그렇게 동작해야 하는지를 먼저 고민합니다.
       </p>
-    </div>
-  </section>
-  <section class="fade-up">
-    <div class="h2-wrap">
-      <h2>Skills</h2>
-      <div class="grad-text">What can I do</div>
-    </div>
-    <div class="content">
-      <h3>Languages</h3>
-      <p>
-      <div class="list-table">
-        <div class="left">
-          R, C, <br>
-          Python,<br>
-          Javascript,<br>
-        </div>
-        <div class="right">
-          C#<br>
-          Java<br>
-          Typescript<br>
-        </div>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#projects">대표 프로젝트 보기 <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
+        <a class="btn btn--glass" href="/blog/harvester.html">인턴십 기술 회고 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
       </div>
-      </p>
-    </div>
-    <div class="content">
-      <h3>Frameworks</h3>
-      <p>
-        Spring Boot, NestJS, Express, WPF
-      </p>
-    </div>
-  </section>
-  <section class="projects-section">
-    <div class="h2-wrap">
-      <h2>Projects</h2>
-      <div class="grad-text">Some of my Work</div>
-      <div class="button-group">
-        <button class="pill selected">All</button>
-        <button class="pill">Spring Boot</button>
-        <button class="pill">Express</button>
-        <button class="pill">NestJS</button>
-        <button class="pill">Optimization</button>
+      <div class="hero__status glass-low">
+        <span><span class="dot" aria-hidden="true"></span><strong>백엔드 인턴 재직 중</strong></span>
+        <span>주력 <strong>NestJS · Spring Boot</strong></span>
+        <span>학습 중 <strong>인프라 · 보안</strong></span>
       </div>
 
-    </div>
-    <!-- ANCHOR - Projects-->
-    <div class="projects-grid">
-      <div class="project-card">
-        <img src="/img/none.png" alt="spring-boot" class="project-thumbnail" />
-        <div class="project-info">
-          <div class="project-title">Havester</div>
-          <div class="project-tags">NestJS / Internship</div>
-          <div class="project-link" onclick="alert('곧 블로그를 작성할 예정입니다!')"><span>↗</span></div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="orbit orbit--1"></div>
+        <div class="orbit orbit--2"></div>
+        <div class="code-pane glass-med"><span class="k">@Injectable</span>()
+<span class="k">export class</span> <span class="f">AuthService</span> {
+  <span class="k">async</span> <span class="f">reissue</span>(refreshToken) {
+    <span class="k">const</span> user = <span class="k">await</span> <span class="k">this</span>.<span class="f">verify</span>(token);
+    <span class="k">return</span> <span class="k">this</span>.<span class="f">rotate</span>(user); <span class="s">// cookie</span>
+  }
+}</div>
+      </div>
+    </section>
+
+    <!-- ============ About ============ -->
+    <section class="section fade-up" id="about" aria-label="자기소개">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2>어떻게 개발하는가</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__main glass-med">
+          <p>
+            저는 <em>동작하지 않는 기능은 직접 구현하고, 익숙한 흐름도 다시 의심하는</em> 개발자입니다.
+            푸시 알림이 두 번씩 오는 버그를 만났을 때, 코드가 아니라 Blue-Green 배포 구조에서
+            두 컨테이너가 동시에 알림을 쏘고 있다는 원인을 찾아낸 것처럼 —
+            문제를 표면이 아닌 구조에서 해결하려고 합니다.
+          </p>
+          <p>
+            팀에서는 주로 백엔드를 전담하며, API 응답 형식과 에러 코드의 표준화,
+            Swagger 문서화처럼 <em>협업의 마찰을 줄이는 구조</em>를 먼저 만들어 왔습니다.
+            UMC에서 Transaction, DDD, DI/IoC 같은 설계 개념을 체계적으로 배운 뒤로는
+            단순 CRUD를 넘어 도메인 중심의 모듈 설계와 결합도를 낮추는 리팩터링에 집중하고 있습니다.
+          </p>
+          <p>
+            지금은 인턴십에서 실서비스를 운영하며 Docker 기반 배포, 인가 구조와 보안(IDOR, 인증 시도 제한),
+            대량 데이터 조회 성능(N+1, 병렬 처리) 같은 운영 관점의 문제로 시야를 넓히는 중입니다.
+          </p>
+        </div>
+        <div class="about__aside">
+          <div class="about__fact glass-low">
+            <div class="label">Education · Activity</div>
+            <div class="value"><strong>숭실대학교</strong> 재학<br>UMC 9기 — Demoday <strong>최우수상</strong></div>
+          </div>
+          <div class="about__fact glass-low">
+            <div class="label">Role in Team</div>
+            <div class="value">백엔드 전담 — API 설계, 인증/인가,<br>알림 시스템, 문서화</div>
+          </div>
+          <div class="about__fact glass-low">
+            <div class="label">Now Learning</div>
+            <div class="value">Docker·배포 운영, 백엔드 보안,<br>쿼리 성능 최적화</div>
+          </div>
         </div>
       </div>
-      
-      <div class="project-card">
-        <img src="/img/areumdap.png" alt="spring-boot" class="project-thumbnail" />
-        <div class="project-info">
-          <div class="project-title">Areumdap</div>
-          <div class="project-tags">Spring Boot / UMC 9th</div>
-          <div class="project-link" onclick="go('/blog/areumdap.html')"><span>↗</span></div>
+    </section>
+
+    <!-- ============ Experience ============ -->
+    <section class="section fade-up" id="experience" aria-label="성장 과정">
+      <div class="section-head">
+        <span class="eyebrow">Experience</span>
+        <h2>기술 성장의 흐름</h2>
+        <p class="lead">연도별 프로젝트 나열이 아니라, 어떤 기술적 확장이 있었는지의 기록입니다.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline__item">
+          <div class="timeline__year">2023</div>
+          <h3>Express로 시작 — 혼자서 끝까지 만들기</h3>
+          <p>
+            학교 축제 쇼핑몰 <a href="/blog/tshop.html">T-Shop</a>과
+            <a href="/blog/idcard.html">임시 학생증 발급 시스템</a>을 혼자 개발·배포했습니다.
+            프론트부터 서버, 배포까지 전 과정을 겪으며 "서비스가 실제로 돌아가게 만드는 일"을 배웠습니다.
+          </p>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__year">2024</div>
+          <h3>사용자가 있는 서비스 — 완성도와 책임</h3>
+          <p>
+            학생회 주최 중고 교재 거래 서비스 <a href="/blog/seodang.html">서령 당근</a>과
+            외주 프로젝트 <a href="/blog/bookroot.html">Book Root</a>를 진행하며
+            신고·관리자·알림 등 운영에 필요한 기능까지 갖춘 서비스를 만들었습니다.
+          </p>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__year">2025</div>
+          <h3>NestJS 심화 — 실시간, 구조, 협업</h3>
+          <p>
+            <a href="/blog/kakaotalk.html">카카오톡 클론</a>에서 WebSocket Room 관리를 직접 설계했고,
+            <a href="/blog/3d-forge.html">3차원 대장간</a>에서는 Pub/Sub 패턴으로 모듈 결합도를 낮추며
+            응답 코드 표준화 등 Spring Boot의 설계 사상을 NestJS에 이식했습니다.
+            <a href="/blog/mory.html">Mory</a>, <a href="/blog/pillink.html">Pillink</a>,
+            <a href="/blog/waoong.html">Wa-oong</a> 등 대회 프로젝트에서 백엔드를 전담했습니다.
+          </p>
+        </div>
+        <div class="timeline__item timeline__item--now">
+          <div class="timeline__year">2026 — NOW</div>
+          <h3>실무와 구조 — Spring Boot, 그리고 인턴십</h3>
+          <p>
+            UMC 9기에서 <a href="/blog/areumdap.html">아름답</a>의 푸시 알림·AI 요약을 맡아
+            Demoday 최우수상을 받았고, 현재는 <a href="/blog/harvester.html">Harvester</a> 백엔드 인턴으로
+            인증·인가, 그룹 권한, 알림 시스템과 보안·성능 이슈를 담당하고 있습니다.
+          </p>
         </div>
       </div>
-    
-      <div class="project-card">
-        <img src="/img/3d-forge.png" alt="spring-boot" class="project-thumbnail" />
-        <div class="project-info">
-          <div class="project-title">3D Forge</div>
-          <div class="project-tags">NestJS / CED Contest</div>
-          <div class="project-link" onclick="go('/blog/3d-forge.html')"><span>↗</span></div>
-        </div>
+    </section>
+
+    <!-- ============ Featured Projects ============ -->
+    <section class="section fade-up" id="projects" aria-label="대표 프로젝트">
+      <div class="section-head">
+        <span class="eyebrow">Featured Projects</span>
+        <h2>대표 프로젝트</h2>
       </div>
 
-      <div class="project-card">
-        <img src="/img/waoong.png" alt="junction" class="project-thumbnail" />
-        <div class="project-info">
-          <div class="project-title">English With Wa-oong</div>
-          <div class="project-tags">NestJS / Junction</div>
-          <div class="project-link" onclick="go('/blog/waoong.html')"><span>↗</span></div>
+      <article class="feature glass-float">
+        <div class="feature__body">
+          <div class="feature__meta">
+            <span class="feature__badge">Internship</span>
+            <span class="feature__period tabular">2026.01 — 재직 중</span>
+          </div>
+          <h3>Harvester</h3>
+          <p class="feature__tagline">온라인 댓글 데이터를 수집·분석해 악성 댓글을 탐지하고 증거를 관리하는 서비스</p>
+          <dl class="feature__facts">
+            <div class="feature__fact">
+              <dt>Problem</dt>
+              <dd>다중 사용자·그룹 환경에서의 데이터 접근 제어와, 실서비스 운영 중 발생한 중복 알림·보안·성능 이슈</dd>
+            </div>
+            <div class="feature__fact">
+              <dt>My Role</dt>
+              <dd><strong>백엔드</strong> — 인증(JWT·Cookie Refresh·이메일 인증), 그룹 기반 인가(RBAC), FCM 푸시 알림, 댓글·작성자 분석 API, 대시보드</dd>
+            </div>
+            <div class="feature__fact">
+              <dt>Solved</dt>
+              <dd>Blue-Green 배포에서 두 컨테이너가 동시에 발송하던 <strong>푸시 알림 중복 버그</strong>를 추적해 해결, <strong>IDOR 취약점</strong>에 소유권 검증 추가, N+1 쿼리 제거와 Elasticsearch 병렬 호출 개선</dd>
+            </div>
+            <div class="feature__fact">
+              <dt>Stack</dt>
+              <dd>NestJS · Prisma · PostgreSQL · Elasticsearch · Redis · FCM · Docker</dd>
+            </div>
+          </dl>
+          <div class="feature__links">
+            <a href="/blog/harvester.html">기술 회고 읽기 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
         </div>
+        <div class="feature__visual">
+          <img src="/img/harvester.png" alt="Harvester 서비스 화면" loading="lazy">
+        </div>
+      </article>
+
+      <div class="feature-row">
+        <article class="mini-feature glass-med">
+          <div class="mini-feature__visual">
+            <img src="/img/areumdap.png" alt="아름답 서비스 화면" loading="lazy">
+          </div>
+          <div class="mini-feature__body">
+            <h3>아름답 <span class="feature__badge" style="margin-left:8px">최우수상</span></h3>
+            <p class="desc">
+              AI와의 대화로 자기 성장을 기록하는 서비스. Spring Boot로 FCM 푸시 알림과
+              Scheduler 기반 리마인드, Spring AI 대화 요약을 구현했습니다. UMC 9기 Demoday 최우수상.
+            </p>
+            <div class="mini-feature__foot">
+              <span class="stack">Spring Boot · JPA · FCM</span>
+              <a href="/blog/areumdap.html">자세히 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="mini-feature glass-med">
+          <div class="mini-feature__visual">
+            <img src="/img/3d-forge.png" alt="3차원 대장간 서비스 화면" loading="lazy">
+          </div>
+          <div class="mini-feature__body">
+            <h3>3차원 대장간</h3>
+            <p class="desc">
+              다중 3D 프린터 원격 관리 시스템. WebSocket 실시간 제어·영상 스트림을 구현하고,
+              Pub/Sub 패턴과 응답 코드 표준화로 유지보수성을 끌어올린 백엔드·프론트 전담 프로젝트입니다.
+            </p>
+            <div class="mini-feature__foot">
+              <span class="stack">NestJS · Socket.IO · TypeORM</span>
+              <a href="/blog/3d-forge.html">자세히 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </article>
       </div>
 
-      <div class="project-card">
-        <img src="/img/pillink.png" alt="Pillink" class="project-thumbnail" />
-        <div class="project-info">
-          <div class="project-title">Pillink</div>
-          <div class="project-tags">NestJS / Unithon </div>
-          <div class="project-link" onclick="go('/blog/pillink.html')"><span>↗</span></div>
+      <!-- ============ Archive ============ -->
+      <div class="section-head" style="margin-top:80px">
+        <span class="eyebrow">Archive</span>
+        <h2 style="font-size:24px">프로젝트 아카이브</h2>
+      </div>
+      <div class="filters" role="group" aria-label="프로젝트 필터">
+        <button class="filter-chip" aria-pressed="true" data-filter="all">All</button>
+        <button class="filter-chip" aria-pressed="false" data-filter="nestjs">NestJS</button>
+        <button class="filter-chip" aria-pressed="false" data-filter="express">Express</button>
+        <button class="filter-chip" aria-pressed="false" data-filter="research">Research</button>
+      </div>
+      <div class="archive">
+        <a class="archive__item" href="/blog/mory.html" data-tags="nestjs">
+          <img class="archive__thumb" src="/img/mory.png" alt="Mory 썸네일" loading="lazy">
+          <div class="archive__info">
+            <h3>Mory</h3>
+            <p class="desc">감정 기록을 AI로 분석해 캐릭터에 반영하는 감정 다이어리</p>
+          </div>
+          <div class="archive__meta">NestJS · SW Contest · 2025<span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="archive__item" href="/blog/pillink.html" data-tags="nestjs">
+          <img class="archive__thumb" src="/img/pillink.png" alt="Pillink 썸네일" loading="lazy">
+          <div class="archive__info">
+            <h3>Pillink</h3>
+            <p class="desc">시니어 복약 관리와 가족 연동을 결합한 헬스케어 앱</p>
+          </div>
+          <div class="archive__meta">NestJS · Unithon · 2025<span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="archive__item" href="/blog/waoong.html" data-tags="nestjs">
+          <img class="archive__thumb" src="/img/waoong.png" alt="English With Wa-oong 썸네일" loading="lazy">
+          <div class="archive__info">
+            <h3>English With Wa-oong</h3>
+            <p class="desc">화면 속 펫이 학습을 리마인드하는 크롬 확장 학습 서비스</p>
+          </div>
+          <div class="archive__meta">NestJS · Junction · 2025<span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="archive__item" href="/blog/wearandshare.html" data-tags="nestjs">
+          <img class="archive__thumb" src="/img/wearandshare.png" alt="Wear & Share 썸네일" loading="lazy">
+          <div class="archive__info">
+            <h3>Wear &amp; Share</h3>
+            <p class="desc">포인트·쿠폰·실시간 채팅을 갖춘 커머스 플랫폼 (외주)</p>
+          </div>
+          <div class="archive__meta">NestJS · Outsourcing · 2025<span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="archive__item" href="/blog/kakaotalk.html" data-tags="nestjs">
+          <img class="archive__thumb" src="/img/kakao.png" alt="카카오톡 클론 썸네일" loading="lazy">
+          <div class="archive__info">
+            <h3>KakaoTalk Clone</h3>
+            <p class="desc">WebSocket Room 관리를 직접 설계한 실시간 채팅</p>
+          </div>
+          <div class="archive__meta">NestJS · WebSocket · 2025<span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="archive__item" href="/blog/bookroot.html" data-tags="express">
+          <img class="archive__thumb" src="/img/bookroot.png" alt="Book Root 썸네일" loading="lazy">
+          <div class="archive__info">
+            <h3>Book Root</h3>
+            <p class="desc">포인트 적립과 판매 랭킹을 갖춘 온라인 서점 (외주)</p>
+          </div>
+          <div class="archive__meta">Express · Outsourcing · 2024<span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="archive__item" href="/blog/seodang.html" data-tags="express">
+          <img class="archive__thumb" src="/img/Seodang.png" alt="서령 당근 썸네일" loading="lazy">
+          <div class="archive__info">
+            <h3>서령 당근</h3>
+            <p class="desc">신고·관리자 기능까지 갖춘 교내 중고 교재 거래 서비스</p>
+          </div>
+          <div class="archive__meta">Express · 학생회 · 2024<span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="archive__item" href="/blog/idcard.html" data-tags="express">
+          <img class="archive__thumb" src="/img/idcard.png" alt="임시 학생증 썸네일" loading="lazy">
+          <div class="archive__info">
+            <h3>임시 학생증</h3>
+            <p class="desc">Code128 바코드를 직접 생성하는 모바일 학생증 발급 시스템</p>
+          </div>
+          <div class="archive__meta">Express · Flask · 2023<span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="archive__item" href="/blog/tshop.html" data-tags="express">
+          <img class="archive__thumb" src="/img/tshop.png" alt="T-Shop 썸네일" loading="lazy">
+          <div class="archive__info">
+            <h3>T-Shop</h3>
+            <p class="desc">축제 게임 보상을 위한 포인트 기반 쇼핑몰 — 혼자 개발·배포</p>
+          </div>
+          <div class="archive__meta">Express · 2023<span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="archive__item" href="/blog/gene.html" data-tags="research">
+          <img class="archive__thumb" src="/img/gene.png" alt="TSP 알고리즘 연구 썸네일" loading="lazy">
+          <div class="archive__info">
+            <h3>TSP 해결 알고리즘 비교 연구</h3>
+            <p class="desc">유전 알고리즘과 개미 군집 최적화의 성능 비교 분석</p>
+          </div>
+          <div class="archive__meta">Research · Optimization<span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ Skills ============ -->
+    <section class="section fade-up" id="skills" aria-label="기술 스택">
+      <div class="section-head">
+        <span class="eyebrow">Skills</span>
+        <h2>기술은 사용한 맥락으로</h2>
+        <p class="lead">숙련도 막대 대신, 각 기술을 실제로 어디에 어떻게 썼는지로 정리했습니다.</p>
+      </div>
+      <div class="skills">
+        <div class="skill-cat glass-med">
+          <h3><i class="fas fa-server" aria-hidden="true"></i>Backend</h3>
+          <ul>
+            <li><strong>NestJS</strong><span class="use"><a href="/blog/harvester.html">Harvester</a> 인증·인가·알림 / <a href="/blog/3d-forge.html">3D 대장간</a> 실시간 제어 외 7개 프로젝트</span></li>
+            <li><strong>Spring Boot</strong><span class="use"><a href="/blog/areumdap.html">아름답</a> — Transaction, DDD, DI/IoC 기반 설계 (UMC 9기)</span></li>
+            <li><strong>Express</strong><span class="use"><a href="/blog/tshop.html">T-Shop</a>, <a href="/blog/bookroot.html">Book Root</a> 등 초기 풀스택 프로젝트</span></li>
+          </ul>
+        </div>
+        <div class="skill-cat glass-med">
+          <h3><i class="fas fa-database" aria-hidden="true"></i>Database &amp; Search</h3>
+          <ul>
+            <li><strong>PostgreSQL · Prisma</strong><span class="use">Harvester 스키마 설계·마이그레이션, N+1 제거</span></li>
+            <li><strong>JPA / Hibernate</strong><span class="use">아름답 도메인 모델링</span></li>
+            <li><strong>Elasticsearch</strong><span class="use">Harvester 댓글·작성자 집계 API, 다중 쿼리 병렬화</span></li>
+            <li><strong>MySQL · TypeORM</strong><span class="use">카카오톡 클론, 3D 대장간</span></li>
+          </ul>
+        </div>
+        <div class="skill-cat glass-med">
+          <h3><i class="fas fa-shield-halved" aria-hidden="true"></i>Auth &amp; Security</h3>
+          <ul>
+            <li><strong>JWT · Refresh Cookie</strong><span class="use">Harvester 토큰 재발급 플로우 설계</span></li>
+            <li><strong>OAuth 2.0</strong><span class="use">Google 서버사이드 OAuth 연동 (Harvester)</span></li>
+            <li><strong>RBAC · 그룹 인가</strong><span class="use">역할 통합 설계, IDOR 취약점 수정 (Harvester)</span></li>
+            <li><strong>이메일 인증</strong><span class="use">인증코드 발송·시도 제한·중복 전송 방지</span></li>
+          </ul>
+        </div>
+        <div class="skill-cat glass-med">
+          <h3><i class="fas fa-bolt" aria-hidden="true"></i>Realtime &amp; Async</h3>
+          <ul>
+            <li><strong>WebSocket · Socket.IO</strong><span class="use">카카오톡 클론 Room 설계, 3D 대장간 원격 제어</span></li>
+            <li><strong>FCM Push</strong><span class="use">Harvester·아름답 푸시 알림, 중복 발송 버그 해결</span></li>
+            <li><strong>Scheduler</strong><span class="use">아름답 리마인드, Harvester 정기 결제 스케줄러</span></li>
+          </ul>
+        </div>
+        <div class="skill-cat glass-med">
+          <h3><i class="fas fa-cubes" aria-hidden="true"></i>Infra &amp; Ops</h3>
+          <ul>
+            <li><strong>Docker</strong><span class="use">Harvester 개발·배포 환경, 볼륨 기반 파일 저장</span></li>
+            <li><strong>Blue-Green 운영</strong><span class="use">배포 구조에서 비롯된 중복 알림 이슈 분석·대응</span></li>
+            <li><strong>Swagger</strong><span class="use">전 프로젝트 API 문서화 — 협업 표준으로 정착</span></li>
+          </ul>
+        </div>
+        <div class="skill-cat glass-med">
+          <h3><i class="fas fa-code" aria-hidden="true"></i>Languages &amp; Tools</h3>
+          <ul>
+            <li><strong>TypeScript · JavaScript</strong><span class="use">주력 — NestJS/Express 전 프로젝트</span></li>
+            <li><strong>Java · Python</strong><span class="use">Spring Boot / Flask, 알고리즘 연구</span></li>
+            <li><strong>C# · C · R</strong><span class="use">WPF, 시스템·통계 과제</span></li>
+            <li><strong>Git · GitHub</strong><span class="use">이슈 기반 브랜치 전략, PR 리뷰 협업</span></li>
+          </ul>
         </div>
       </div>
+    </section>
 
-      <div class="project-card">
-        <img src="/img/mory.png" alt="Mory" class="project-thumbnail" />
-        <div class="project-info">
-          <div class="project-title">Mory</div>
-          <div class="project-tags">NestJS / SW Contest </div>
-          <div class="project-link" onclick="go('/blog/mory.html')"><span>↗</span></div>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="/img/wearandshare.png" alt="Wear & Share" class="project-thumbnail" />
-        <div class="project-info">
-          <div class="project-title">Wear & Share</div>
-          <div class="project-tags">NestJS / Outsourcing </div>
-          <div class="project-link" onclick="go('/blog/wearandshare.html')"><span>↗</span></div>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="/img/kakao.png" alt="KakaoTalk Clone Coding" class="project-thumbnail" />
-        <div class="project-info">
-          <div class="project-title">KakaoTalk Clone</div>
-          <div class="project-tags">NestJS / WebSocket</div>
-          <div class="project-link" onclick="go('/blog/kakaotalk.html')"><span>↗</span></div>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="/img/bookroot.png" alt="Book Root" class="project-thumbnail" />
-        <div class="project-info">
-          <div class="project-title">Book Root</div>
-          <div class="project-tags">Express / Outsourcing</div>
-          <div class="project-link" onclick="go('/blog/bookroot.html')"><span>↗</span></div>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="/img/Seodang.png" alt="서령 당근" class="project-thumbnail" />
-        <div class="project-info">
-          <div class="project-title">서령 당근</div>
-          <div class="project-tags">Express / Student Council</div>
-          <div class="project-link" onclick="go('/blog/seodang.html')"><span>↗</span></div>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="/img/idcard.png" alt="임시 학생증" class="project-thumbnail" />
-        <div class="project-info">
-          <div class="project-title">임시 학생증</div>
-          <div class="project-tags">Express / Deployment</div>
-          <div class="project-link" onclick="go('/blog/idcard.html')"><span>↗</span></div>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="/img/tshop.png" alt="T-Shop" class="project-thumbnail" />
-        <div class="project-info">
-          <div class="project-title">T-Shop</div>
-          <div class="project-tags">Express / Deployment</div>
-          <div class="project-link" onclick="go('/blog/tshop.html')"><span>↗</span></div>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="/img/gene.png" alt="gene" class="project-thumbnail" />
-        <div class="project-info">
-          <div class="project-title">여행하는 외판원 문제 해결 알고리즘 비교 연구</div>
-          <div class="project-tags">Optimization</div>
-          <div class="project-link" onclick="go('/blog/gene.html')"><span>↗</span></div>
-        </div>
-      </div>
-
-      <!-- 반복... -->
-    </div>
-  </section>
-  <section class="contact-section fade-up">
-    <div class="h2-wrap">
-      <h2>Contacts</h2>
-      <div class="grad-text">Lets work together</div>
-    </div>
-    <div class="contact-list">
-      <div class="contact-item" onclick="go('https://www.instagram.com/jheon._.lee06/')">
+    <!-- ============ Contact ============ -->
+    <section class="section fade-up" id="contact" aria-label="연락처" style="padding-bottom:20px">
+      <div class="contact__panel glass-float">
         <div>
-          <i class="fab fa-instagram"></i>
-          <span class="contact-label">Instagram</span>
+          <span class="eyebrow">Contact</span>
+          <h2>함께 만들 문제를<br>찾고 있습니다</h2>
+          <p class="lead">프로젝트 협업이나 기술 이야기는 언제든 환영합니다.<br>아래 채널에서 가장 빠르게 응답합니다.</p>
         </div>
-        <span class="contact-value">@jheon._.lee06</span>
-      </div>
-      <div class="contact-item" onclick="go('https://github.com/Function1790')">
-        <div>
-          <i class="fab fa-github"></i>
-          <span class="contact-label">GitHub</span>
+        <div class="contact__list">
+          <a class="contact__item glass-low" href="https://github.com/Function1790" target="_blank" rel="noopener">
+            <span class="id"><i class="fab fa-github" aria-hidden="true"></i>GitHub</span>
+            <span class="handle">@Function1790</span>
+          </a>
+          <a class="contact__item glass-low" href="https://www.instagram.com/jheon._.lee06/" target="_blank" rel="noopener">
+            <span class="id"><i class="fab fa-instagram" aria-hidden="true"></i>Instagram</span>
+            <span class="handle">@jheon._.lee06</span>
+          </a>
         </div>
-        <span class="contact-value">Function1790</span>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Jaeheon Lee — Function1790</span>
+    <span>Built with vanilla HTML/CSS/JS · <a href="https://github.com/Function1790/Function1790.github.io" target="_blank" rel="noopener">Source</a></span>
+  </footer>
+
+  <script src="/src/script.js" defer></script>
 </body>
-<script src="/src/script.js"></script>
 
 </html>

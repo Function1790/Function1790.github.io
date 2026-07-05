@@ -1,9 +1,9 @@
 # Pillink
-<desc>개발 기간|2025-06-24 ~ 2025-08-11</desc>
+<desc>개발 기간|TODO: 개발 기간 확인 필요</desc>
 <desc>프레임워크|NestJS</desc>
-<desc>프로젝트 유형|대회 작품</desc>
+<desc>프로젝트 유형|대회 작품 (Unithon)</desc>
 <desc>역할|백엔드</desc>
-<desc>소스코드|<a>https://github.com/gimchibutchimgae/Mory-Backend</a></desc>
+<desc>소스코드|TODO: Pillink 저장소 주소 확인 필요</desc>
 ## 소개
 Pillink는 시니어의 복약 누락과 약물 부작용을 예방하기 위해 AI 기반 복약 관리와 가족 연동 기능을 결합한 헬스케어 앱입니다.
 복약 알람, 복용 캘린더, AI 약물 상호작용 분석 리포트, 위험도 시각화 기능을 통해 보호자와 대상자가 실시간으로 복약 상태를 확인하고 안전하게 약을 복용할 수 있도록 돕습니다.

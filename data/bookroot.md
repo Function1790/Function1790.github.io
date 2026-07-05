@@ -1,4 +1,4 @@
-# Boot Root
+# Book Root
 <desc>개발 기간|2024-11-21 ~ 2024-11-24</desc>
 <desc>프레임워크|Express</desc>
 <desc>프로젝트 유형|외주</desc>

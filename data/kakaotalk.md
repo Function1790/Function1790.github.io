@@ -13,6 +13,6 @@
 - MySQL
 - TypeORM
 - **WebSocket**(1:1, 1:N)
-- WebSocket의 동작 오류 부분이 있는 시스템을 직접 설계
+- WebSocket의 한계를 보완하는 Room 관리 시스템을 직접 설계
 - 채팅 방 단위로 클라이언트 관리
 - 친구 추가 및 방 생성 기능 구현

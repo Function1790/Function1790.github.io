@@ -1,74 +1,88 @@
-// Title
-const title = document.getElementsByClassName("typing")[0];
-const texts = {
-  title: "당연함에 의문을 던지고,\n익숙함 속에서 새로움을 찾습니다.",
-};
-const cursorHTML = '<span class="cursor">.</span>';
+// ============================================================
+// Obsidian Aurora Glass — interactions
+// transform/opacity 기반, prefers-reduced-motion 존중
+// ============================================================
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const print = console.log;
-function sleep(t) {
-  return new Promise((resolve) => setTimeout(resolve, t));
+// ---------- Nav: 스크롤 시 유리 불투명도 증가 ----------
+const nav = document.querySelector(".nav");
+
+function onScroll() {
+  nav.classList.toggle("scrolled", window.scrollY > 24);
+}
+window.addEventListener("scroll", onScroll, { passive: true });
+onScroll();
+
+// ---------- Nav: liquid indicator (현재 섹션 추적) ----------
+const navLinks = [...document.querySelectorAll(".nav__links a")];
+const indicator = document.querySelector(".nav__indicator");
+const sections = navLinks
+  .map((a) => document.querySelector(a.getAttribute("href")))
+  .filter(Boolean);
+
+function moveIndicator(link) {
+  if (!indicator || !link) return;
+  const parent = link.closest(".nav__links");
+  const rect = link.getBoundingClientRect();
+  const parentRect = parent.getBoundingClientRect();
+  indicator.style.left = rect.left - parentRect.left + 8 + "px";
+  indicator.style.width = rect.width - 16 + "px";
+  indicator.style.opacity = "1";
 }
 
-(async function () {
-  title.innerHTML = cursorHTML;
-  let time, output, index;
-  for (var i in texts.title) {
-    time = 70;
-    output = texts.title[i];
-    index = i;
-    if (texts.title[i] == "\\") {
-      time = 250;
-    } else if (texts.title[i] == "\n") {
-      output = "<br>";
-      time = 250;
-    }
-    title.innerHTML = title.innerHTML.replace(cursorHTML, "");
-    title.innerHTML += output;
-    title.innerHTML += cursorHTML;
-    await sleep(time);
-  }
-  //title.innerHTML = title.innerHTML.replace("|", "");
-  cursor = document.getElementsByClassName("cursor")[0];
-  while (true) {
-    cursor.style.backgroundColor = "transparent";
-    await sleep(1000);
-    cursor.style.backgroundColor = "white";
-    await sleep(1000);
-  }
-})();
+function setActive(id) {
+  navLinks.forEach((a) => {
+    const current = a.getAttribute("href") === "#" + id;
+    a.setAttribute("aria-current", current ? "true" : "false");
+    if (current) moveIndicator(a);
+  });
+}
 
-// Fade
-const elements = document.querySelectorAll(".fade-up");
+if (sections.length) {
+  const sectionObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) setActive(entry.target.id);
+      });
+    },
+    { rootMargin: "-35% 0px -55% 0px" }
+  );
+  sections.forEach((s) => sectionObserver.observe(s));
+}
 
-const observer = new IntersectionObserver(
+window.addEventListener("resize", () => {
+  const current = navLinks.find((a) => a.getAttribute("aria-current") === "true");
+  if (current) moveIndicator(current);
+});
+
+// ---------- Reveal: fade-up ----------
+const revealObserver = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
         entry.target.classList.add("show");
+        revealObserver.unobserve(entry.target);
       }
     });
   },
-  { threshold: 0.1 }
+  { threshold: 0.08 }
 );
+document.querySelectorAll(".fade-up").forEach((el) => {
+  if (reduceMotion) el.classList.add("show");
+  else revealObserver.observe(el);
+});
 
-elements.forEach((el) => observer.observe(el));
+// ---------- Archive 필터 ----------
+const chips = [...document.querySelectorAll(".filter-chip")];
+const archiveItems = [...document.querySelectorAll(".archive__item")];
 
-// Projects
-const projectItems = document.querySelectorAll(".project-item");
-
-const observer2 = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("show");
-        observer2.unobserve(entry.target); // 한 번만 실행되도록
-      }
+chips.forEach((chip) => {
+  chip.addEventListener("click", () => {
+    const filter = chip.dataset.filter;
+    chips.forEach((c) => c.setAttribute("aria-pressed", c === chip ? "true" : "false"));
+    archiveItems.forEach((item) => {
+      const tags = (item.dataset.tags || "").split(/\s+/);
+      item.classList.toggle("hidden", filter !== "all" && !tags.includes(filter));
     });
-  },
-  {
-    threshold: 0.2,
-  }
-);
-
-projectItems.forEach((item) => observer2.observe(item));
+  });
+});
