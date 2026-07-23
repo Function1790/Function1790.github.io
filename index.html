@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>이재헌 (Function1790) — 백엔드 개발자</title>
+  <title>Function1790</title>
   <meta name="description" content="서비스를 만들고 운영하며 성장해 온 백엔드 개발자 이재헌의 포트폴리오. NestJS·Spring Boot 기반 개발 경험과 인증·인가, 보안 문제 해결 기록을 소개합니다.">
   <link rel="canonical" href="https://function1790.github.io/">
   <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
@@ -48,34 +48,51 @@
   <main id="main">
     <!-- ============ Hero ============ -->
     <section class="hero" aria-label="소개">
-      <div class="hero__eyebrow"><span class="eyebrow">Backend Engineer · Seoul</span></div>
-      <h1>서비스를 만들고 운영하며<br><span class="shine">성장해 온 백엔드 개발자</span></h1>
-      <p class="hero__desc">
-        안녕하세요, <strong>이재헌</strong>입니다.
-        NestJS와 Spring Boot를 중심으로 여러 서비스를 개발해 왔습니다.
-        현재는 인턴십에서 실서비스의 인증·인가, 그룹 권한, 알림 시스템을 담당하고 있으며,
-        <strong>IDOR 취약점과 중복 알림 문제</strong>를 해결하며 운영 환경의 문제까지 다루고 있습니다.
-      </p>
-      <div class="hero__actions">
-        <a class="btn btn--primary" href="#projects">프로젝트 보기 <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
-        <a class="btn btn--glass" href="#experience">경험 보기 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-      </div>
-      <div class="hero__status glass-low">
-        <span><span class="dot" aria-hidden="true"></span><strong>백엔드 실무 경험</strong></span>
-        <span>주력 <strong>NestJS · Spring Boot</strong></span>
-        <span>관심 분야 <strong>보안 · 성능 · 운영</strong></span>
+      <div class="hero__topline">
+        <span class="eyebrow">Backend Engineer</span>
+        <span class="hero__location">Seoul, KR <span aria-hidden="true">/</span> 2026</span>
       </div>
 
-      <div class="hero__visual" aria-hidden="true">
-        <div class="orbit orbit--1"></div>
-        <div class="orbit orbit--2"></div>
-        <div class="code-pane glass-med"><span class="k">@Injectable</span>()
-<span class="k">export class</span> <span class="f">AuthService</span> {
-  <span class="k">async</span> <span class="f">reissue</span>(refreshToken) {
-    <span class="k">const</span> user = <span class="k">await</span> <span class="k">this</span>.<span class="f">verify</span>(token);
-    <span class="k">return</span> <span class="k">this</span>.<span class="f">rotate</span>(user); <span class="s">// cookie</span>
-  }
-}</div>
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <p class="hero__index">01 — Portfolio</p>
+          <h1>백엔드 개발자<br><span>이재헌입니다.</span></h1>
+          <p class="hero__desc">
+            서비스를 만들고 운영하며 문제를 해결해 왔습니다.
+            NestJS와 Spring Boot를 중심으로 인증·인가, 알림,
+            데이터 조회 성능과 같은 백엔드 문제를 다룹니다.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projects">프로젝트 보기 <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
+            <a class="btn btn--glass" href="#experience">커리어 보기 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <aside class="hero__profile" aria-label="현재 업무 정보">
+          <div class="hero__profile-top">
+            <span>Currently</span>
+            <span>01</span>
+          </div>
+          <h2>LALA</h2>
+          <p>Harvester Backend Developer</p>
+          <div class="hero__profile-line" aria-hidden="true"></div>
+          <dl class="hero__profile-facts">
+            <div>
+              <dt>Stack</dt>
+              <dd>NestJS<br>Spring Boot</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Security<br>Performance</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="hero__facts" aria-label="주요 정보">
+        <div><span>Experience</span><strong>Backend Development</strong></div>
+        <div><span>Projects</span><strong>Service · API · Realtime</strong></div>
+        <div><span>Contact</span><strong>GitHub @Function1790</strong></div>
       </div>
     </section>
 
