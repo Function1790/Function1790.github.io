@@ -231,6 +231,14 @@ main {
   color: var(--ice-cyan);
 }
 
+.hero h1 .hero__role {
+  display: inline-block;
+  color: var(--text-primary);
+  font-size: 0.76em;
+  letter-spacing: -0.065em;
+  white-space: nowrap;
+}
+
 .hero__desc {
   max-width: 520px;
   margin-top: 34px;
